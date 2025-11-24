@@ -61,6 +61,3 @@ Top occupation in India (>50K): Prof-specialty
 **Made with love by Abishek**  
 Feel free to reach out!
 
-- [ ] Project 3 – Medical Data Visualizer  
-- [ ] Project 4 – Page View Time Series Visualizer  
-- [ ] Project 5 – Sea
